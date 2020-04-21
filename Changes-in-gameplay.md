@@ -95,3 +95,12 @@ This requires recompiling. You must change the race table. It's called `RaceTabl
 ### Reverting to legacy behavior
 
 `> cset extended_race_selection`
+
+# Multiplaying
+
+There are many reasons to disallow multiplaying and I understand why many MUD operators don't like it. However, nowadays a MUD is lucky to have a handful of players, so I felt that it's better to allow multiplaying.
+
+### Reverting to legacy behavior
+
+`> cset allow_multiplaying`
+
