@@ -1,6 +1,6 @@
 # Introduction
 
-While I try to preserve the original gameplay as much as possible, I have made certain changes where I felt the original was too weird or unbalanced. Also, since I operated an SWRiP based mud in the past, I have a good sense of what simple doesn't work very well.
+While I try to preserve the original gameplay as much as possible, I have made certain changes where I felt the original was too weird or unbalanced. Also, since I operated an SWRiP based mud in the past, I have a good sense of what simply doesn't work very well.
 
 In most cases it's possible to revert to the original behavior (I call this "legacy behavior" from now on) without recompiling as described below.
 
