@@ -45,7 +45,7 @@ Currently this is not supported. I may or may not fix that at some point in the 
 
 * Application-based membership
 * Ability to delete guild
-* Automatic deletion of guilds with no activity for a certain period
+* Automatic deletion of inactive guilds
 
 # Hunger/thirst
 
