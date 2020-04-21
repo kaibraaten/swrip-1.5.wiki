@@ -46,3 +46,52 @@ Currently this is not supported. I may or may not fix that at some point in the 
 * Application-based membership
 * Ability to delete guild
 * Automatic deletion of guilds with no activity for a certain period
+
+# Hunger/thirst
+
+Since most players hate hunger and thirst, and since it's only common in survival games, I have disabled this system.
+
+### Reverting to legacy behavior
+
+You can toggle this behavior with `cset disable_hunger` if you want.
+
+# Permadeath
+
+Permadeath always was a huge source of conflict between players, and frequently resulted in a lot of extra work for immortals. I have disabled permadeath.
+
+### Reverting to legacy behavior
+
+`> cset permadeath`
+
+# Choose Jedi on character generation
+
+This is the original SWR behavior. SWRiP, and indeed most MUDs I know of, have removed this option because they want the Force to be rare. I have changed back to stock SWR behavior.
+
+It's still possible to roll the Force randomly like before. And for the record, the chance is 2.5%, and the Frc stat is randomized.
+
+People who pick Jedi at character generation will always have 20 in the Frc stat. It would be unfair if people could get a useless character if they have bad luck.
+
+### Reverting to legacy behavior
+
+`> cset can_choose_jedi`
+
+# Race selection on character generation
+
+In legacy SWRiP the choice of races is huge. I felt that trimming it down was better. I went for races that appear in the original trilogy. The current selection is:
+
+* Human
+* Wookiee
+* Twi'lek
+* Rodian
+* Mon Calamari
+* Trandoshan
+* Sullustan
+* Ithorian
+
+### Changing the selection
+
+This requires recompiling. You must change the race table. It's called `RaceTable` and you find it in `const.cpp`. For each element you'll see that the final data member is a boolean. Setting it to `true` will make it possible to choose that race.
+
+### Reverting to legacy behavior
+
+`> cset extended_race_selection`
