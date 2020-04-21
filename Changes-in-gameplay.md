@@ -10,6 +10,8 @@ In my experience the original clan system has a few problems. In some cases a cl
 
 Having premade clans for the players to join is very uncommon outside MUDs, usually the players can start their own guilds. And this is exactly what I've done here.
 
+Aside from what's described in this text, guilds behave like normal subclans.
+
 ### Guild affiliation
 
 You'll notice that there are in fact three premade clans in the game. These are "The Empire", "The Rebel Alliance", and "Independent Factions". Any guild started by players must be a subclan of one of these. This affects what ships a guild can own, how enemy mobs react, and you can treat all subclans uniformly in scripts if needed. There may be other consequences that don't remember right now.
@@ -38,3 +40,9 @@ Personally I prefer the first solution, and perhaps I'll get around to coding it
 ### Reverting to legacy behavior
 
 Currently this is not supported. I may or may not fix that at some point in the future.
+
+### Ideas for further enhancements
+
+* Application-based membership
+* Ability to delete guild
+* Automatic deletion of guilds with no activity for a certain period
