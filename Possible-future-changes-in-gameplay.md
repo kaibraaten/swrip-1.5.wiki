@@ -10,6 +10,6 @@ These are easily the most useless and least popular classes. Merging them into a
 
 # Starship templates
 
-Building ships for players is quite a chore. If you have small staff it's a bad situation. A better idea is to create templates which are instanced when players by them. This is just like mobs and objects where you have a prototype from which instances are created.
+Building ships for players is quite a chore. If you have small staff it's a bad situation. A better idea is to create templates which are instanced when players buy them. This is just like mobs and objects where you have a prototype from which instances are created.
 
 SWRiP 2.0 already has some support for this. SWFotE also have such a system in place. Both have the problem that you must create the template files by hand, then pray you didn't make a mistake. A superior solution is to allow immortals to create templates (or prototypes if you want to call it that) dynamically within the game. I did this in a MUD I used to work on, and it made things much more convenient.
