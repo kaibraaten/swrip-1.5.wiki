@@ -22,3 +22,18 @@ Player homes are a scarce commodity because they have to be built manually, just
 
 Moving on from that long tirade, I propose doing something similar to ship templates. Create a few prefabricated houses which serve as prototypes. Then, as a player buys a home, that house is copied down to every detail and instanced in the game world. That solves the problem of having to build new homes all the time. The second problem is how they're linked to the game world. We don't want the situation where we must extend the "hallway" (or whatever you'll call it). I propose that you have a sort of lobby room (or street, or whatever) that acts as a teleporter into homes. Then you could for instance do `enter <name>` to go to the correct home. Or perhaps push a button. Or perhaps something entirely different.
 
+# Weapon and armor balance
+
+Builders can freely set stats on weapons and armor, which means they vary wildly. Obviously this isn't a good situation. I propose having a standard for each weapon type. Then builders could adjust it in a ovalue. That ovalue would be a percentage of default damage such that 100% is standard, 50% is half damage, and 200% is double damage. The same concept could be used for armor.
+
+# Newbie equipment per class
+
+Rather than everyone getting a vibro-blade and a glowrod, I propose players get some starting equipment appropriate to their class. For instance, an engineer would get a toolkit. The combat class may get a blaster and some very basic armor. Jedi may get a practice lightsaber (no doubt many will disagree).
+
+# Newbie friendly starter area
+
+Let's face it. Starting out is brutal. You get out of the newbie academy, and unless you're already intimately familiar with the MUD, you have absolutely no idea what you're supposed to do. Where do you get your first skills as a smuggler or diplomat? Or as an engineer? Only combatants have it easy. For everyone else you'll have to search the entire game world just to learn some skills.
+
+Instead, I propose expanding Tatooine for this purpose. All players would go there after newbie school. There would be teachers for ALL classes, but only up to a certain level. The planet would need to have enough content to keep players occupied for a while. Whether the area is designed for levels 1-10 or 1-20 (or even 1-30) is a matter of debate.
+
+Why Tatooine? Because it seems every Star Wars hero starts out on some desert planet.
