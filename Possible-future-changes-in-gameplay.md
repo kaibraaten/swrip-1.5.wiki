@@ -28,7 +28,7 @@ Builders can freely set stats on weapons and armor, which means they vary wildly
 
 # Newbie equipment per class
 
-Rather than everyone getting a vibro-blade and a glowrod, I propose players get some starting equipment appropriate to their class. For instance, an engineer would get a toolkit. The combat class may get a blaster and some very basic armor. Jedi may get a practice lightsaber (no doubt many will disagree).
+Rather than everyone getting a vibro-blade and a glowrod, I propose players get some starting equipment appropriate to their class. For instance, an engineer would get a toolkit. The combat class may get a blaster and some very basic armor. Jedi may get a practice lightsaber (up for debate of course).
 
 # Newbie friendly starter area
 
@@ -37,3 +37,5 @@ Let's face it. Starting out is brutal. You get out of the newbie academy, and un
 Instead, I propose expanding Tatooine for this purpose. All players would go there after newbie school. There would be teachers for ALL classes, but only up to a certain level. The planet would need to have enough content to keep players occupied for a while. Whether the area is designed for levels 1-10 or 1-20 (or even 1-30) is a matter of debate.
 
 Why Tatooine? Because it seems every Star Wars hero starts out on some desert planet.
+
+Additionally it might be a good idea if they get a datapad with some pointers on how to get started with their class.
