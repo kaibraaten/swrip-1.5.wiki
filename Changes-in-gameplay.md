@@ -108,4 +108,4 @@ There are many reasons to disallow multiplaying and I understand why many MUD op
 
 | Command                      | Reason                                                                    |
 | ---------------------------- | ------------------------------------------------------------------------- |
-| massign, oassign and rassign | Just use `vassign` instead. The code is still present, just commented out.|
+| massign, oassign and rassign | Kind of pointless really. Just use `vassign` instead. The code is still present, just commented out if you want to use them.|
