@@ -104,3 +104,8 @@ There are many reasons to disallow multiplaying and I understand why many MUD op
 
 `> cset allow_multiplaying`
 
+# Deprecated commands
+
+| Command                      | Reason                                                                    |
+| ---------------------------- | ------------------------------------------------------------------------- |
+| massign, oassign and rassign | Just use `vassign` instead. The code is still present, just commented out.|
