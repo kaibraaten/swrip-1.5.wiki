@@ -47,6 +47,3 @@ The pet system is kinda incomplete. Here's how it currently works. You go to a p
 Here's the biggest issue: If the pet for some reason stops following you then there's no way for you to make it follow you again. So as you probably already have derived from this, if the pet is loaded into a different room than you, then it will no longer follow, and you can't make it to follow. I have solved this by altering the `do_order()` command so that it always works on pets. That way you can order it to follow you.
 
 The next problem is that it will be hard to find your pet if you don't remember where it was last time quit the game. A possible solution would be to move the pet to the player's home if they're loaded into different rooms. But what then if the player has no home?
-
-
-### Essential changes
