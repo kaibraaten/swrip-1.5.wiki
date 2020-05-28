@@ -42,8 +42,17 @@ Additionally it might be a good idea if they get a datapad with some pointers on
 
 # Pet woes
 
+### Status quo
+
 The pet system is kinda incomplete. Here's how it currently works. You go to a pet shop. You buy the pet. The pet mobile is created, follows you, and it gets affected by charm. When you quit, the pet is saved in the pfile. Its current location is also saved. Next time you log on, your pet is loaded and placed into the room where it was saved, which may or may not be your current room. If it's in the same room as you when loaded, then it automatically follows you.
 
 Here's the biggest issue: If the pet for some reason stops following you then there's no way for you to make it follow you again. So as you probably already have derived from this, if the pet is loaded into a different room than you, then it will no longer follow, and you can't make it to follow. I have solved this by altering the `do_order()` command so that it always works on pets. That way you can order it to follow you.
 
 The next problem is that it will be hard to find your pet if you don't remember where it was last time quit the game. A possible solution would be to move the pet to the player's home if they're loaded into different rooms. But what then if the player has no home?
+
+### Minor enhancements
+
+The following is a list of ideas that will not alter gameplay significantly.
+
+* Ability to have multiple pets.
+* Ability to summon and dismiss pets to make it easier to manage multiple pets.
