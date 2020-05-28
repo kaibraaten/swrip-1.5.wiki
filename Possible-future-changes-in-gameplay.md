@@ -52,7 +52,14 @@ The next problem is that it will be hard to find your pet if you don't remember 
 
 ### Minor enhancements
 
-The following is a list of ideas that will not alter gameplay significantly.
+The following is a list of ideas that will not alter gameplay significantly. There's a good chance I'll implement these.
 
 * Ability to have multiple pets.
 * Ability to summon and dismiss pets to make it easier to manage multiple pets.
+
+### Major enhancements
+
+The following things will probably never be implemented.
+
+* Ability to level up pets
+* Combat roles for pets. For instance you could have a tank pet that can hold the enemy's attention. This could be implemented trivially by using the `rescue` command from a specfun, or even a mudprog. 
