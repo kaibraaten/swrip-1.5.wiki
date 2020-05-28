@@ -111,3 +111,7 @@ There are many reasons to disallow multiplaying and I understand why many MUD op
 | massign, oassign and rassign | Kind of pointless really. Just use `vassign` instead. The code is still present, just commented out if you want to use them.|
 | loadarea                     | Prototype areas are now always loaded.|
 | unfoldarea                   | This command makes no sense with the new area loading code.|
+
+# Pets
+
+You can now use the `order` command on pets, even when they're not following you. This is so that you can make them follow you if they're not currently doing so.
