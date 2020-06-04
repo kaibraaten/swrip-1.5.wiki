@@ -118,7 +118,7 @@ You can now use the `order` command on pets, even when they're not following you
 
 # Player homes
 
-Player homes have been enhanced with som additional features, and the new implementation is cleaner. The main issue with the original code is that when a player buy a home, the original area is permanently changed. The relevant room has its room title and room flags altered. This is very inconvenient when you want to free up homes occupied by inactive or deleted players.
+Player homes have been enhanced with som additional features, and the new implementation is cleaner. The main issue with the original code is that when a player buys a home, the original area is permanently changed. The relevant room has its room title and room flags altered. This is very inconvenient when you want to free up homes occupied by inactive or deleted players.
 
 In the new implementation the original room is untouched. Instead, certain things, like room name, description and flags, are overridden dynamically. Homes are stored in the `data/homes` directory.
 
