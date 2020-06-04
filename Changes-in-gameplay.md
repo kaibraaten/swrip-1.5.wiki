@@ -115,3 +115,22 @@ There are many reasons to disallow multiplaying and I understand why many MUD op
 # Pets
 
 You can now use the `order` command on pets, even when they're not following you. This is so that you can make them follow you if they're not currently doing so.
+
+# Player homes
+
+Player homes have been enhanced with som additional features, and the new implementation is cleaner. The main issue with the original code is that when a player buy a home, the original area is permanently changed. The relevant room has its room title and room flags altered. This is very inconvenient when you want to free up homes occupied by inactive or deleted players.
+
+In the new implementation the original room is untouched. Instead, certain things, like room name, description and flags, are overridden dynamically. Homes are stored in the `data/homes` directory.
+
+The basic features of a player home is that it allows one to quit there (courtesy of the Hotel flag), and that you can store items on the floor. Additionally there is now an `UPGRADEHOME` command which can be used to unlock additional features:
+
+* Factory: Adds the `factory` flag to the home allowing you to craft items there.
+* Refinery: Adds the `refinery` flag so you can refine spice.
+* Residents: Allows you to use the `ADDRESIDENT` and `REMOVERESIDENT` commands on the home.
+* Decorate: Allows you to use the `DECORATE` command to change room name and description.
+
+You can own one home, but you can be resident at several. The difference between an owner and a resident is that the owner has access to the `SELLHOME`, `UPGRADEHOME`, `ADDRESIDENT`, `REMRESIDENT` and `DECORATE` commands.
+
+There's also a new `HOMESTAT` command that shows some info about the home.
+
+When the mud is booted all the homes in `data/homes` are preloaded. This means that they are partially loaded. The data that is preloaded is room name (so the room exits into the home looks right in the game world) and the list of residents. When someone from the list of the residents enters the game, the rest of the data is loaded, which includes flags, room description and stored items.
