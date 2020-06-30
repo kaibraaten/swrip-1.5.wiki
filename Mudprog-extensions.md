@@ -62,3 +62,9 @@ Note that you can't tack a comment to the end of another statement. Comments mus
 # if position($*) == \<text string\>
 
 This if check now also works with text strings like "sitting" in addition to numbers as before.
+
+# if sex($*) == \<text string\>
+
+This if check now also works with text strings like "male", "female" and "neutral" in addition to numbers as before. Note that "neutral" and "undistinguished" are considered the same, so make your pick.
+
+
