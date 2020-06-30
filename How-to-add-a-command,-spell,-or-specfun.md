@@ -15,4 +15,4 @@ The problem with the `dlsym()` solution is that it's part of the POSIX standard,
 5. Reboot mud.
 6. Add it in the game with `cedit` as usual.
 
-Note that you shouldn't edit `src/tables.cpp`, because your changes will be overwritten by the Python script next time you compile.
+Note that you shouldn't edit `src/tables.cpp`, because your changes will be overwritten by the ``make_lookup_table.py`` script next time you compile.
