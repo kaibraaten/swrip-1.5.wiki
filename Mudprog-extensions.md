@@ -33,7 +33,7 @@ Or...
         yetsomethingelse
     endif
 
-I'm confident just about everyone would agree the second snippet is nicer. It's much easier to follow the logic.
+I'm confident just about everyone would agree the second snippet is nicer. It's much easier to follow the logic. **Update: The two snippets above are NOT equivalent. My bad. if-and does not work correctly. Check back later.**
 
 Generally speaking these enhancements are implemented without altering the original script driver engine. This is because it would be very risky. Instead new features are translated into old ones before the script is fed into the driver. In the above example, the second snippet is rewritten into the first one.
 
@@ -58,3 +58,7 @@ Example:
     mpecho Some clever echo.
 
 Note that you can't tack a comment to the end of another statement. Comments must be on its own line.
+
+# if position($*) == <text string>
+
+This if check now also works with text strings like "sitting" in addition to numbers as before.
