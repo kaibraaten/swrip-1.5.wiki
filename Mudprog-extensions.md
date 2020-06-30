@@ -41,13 +41,13 @@ Generally speaking these enhancements are implemented without altering the origi
 
 In the original mudprog language there's no concept of "else if". You don't strictly need it of course, but not having it can make the code hard to read as in the example at the top of the page. In our extended language we introduce ``elif``. Looking at the example at the top should make it obvious how it works.
 
-# if-and
+# ~~if-and~~
 
-**Newsflash: This extension is currently not working correctly.**
+**This extension is currently not working correctly.**
 
-The original language has `if-or` but not `if-and`. See the example at the top to discover how `if-and` can improve your life.
+~~The original language has `if-or` but not `if-and`. See the example at the top to discover how `if-and` can improve your life.~~
 
-*Caution: In a real programming language you can mix ``and``/``or`` in the same expression. Don't do this in mudprogs, it's not supported.*
+~~*Caution: In a real programming language you can mix ``and``/``or`` in the same expression. Don't do this in mudprogs, it's not supported.*~~
 
 # Comments
 Any line beginning with ``--`` is considered a comment.
