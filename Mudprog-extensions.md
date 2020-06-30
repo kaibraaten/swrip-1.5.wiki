@@ -43,6 +43,8 @@ In the original mudprog language there's no concept of "else if". You don't stri
 
 # if-and
 
+**Newsflash: This extension is currently not working correctly.**
+
 The original language has `if-or` but not `if-and`. See the example at the top to discover how `if-and` can improve your life.
 
 *Caution: In a real programming language you can mix ``and``/``or`` in the same expression. Don't do this in mudprogs, it's not supported.*
