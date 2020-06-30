@@ -53,6 +53,6 @@ Any line beginning with ``--`` is considered a comment.
 Example:
 
     -- I'm a comment
-    mpecho $ Some clever echo.
+    mpecho Some clever echo.
 
 Note that you can't tack a comment to the end of another statement. Comments must be on its own line.
