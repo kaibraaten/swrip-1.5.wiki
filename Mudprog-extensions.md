@@ -59,6 +59,6 @@ Example:
 
 Note that you can't tack a comment to the end of another statement. Comments must be on its own line.
 
-# if position($*) == <text string>
+# if position($*) == \<text string\>
 
 This if check now also works with text strings like "sitting" in addition to numbers as before.
