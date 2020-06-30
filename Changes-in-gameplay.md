@@ -134,3 +134,7 @@ You can own one home, but you can be resident at several. The difference between
 There's also a new `HOMESTAT` command that shows some info about the home.
 
 When the mud is booted all the homes in `data/homes` are preloaded. This means that they are partially loaded. The data that is preloaded is room name (so the room exits into the home looks right in the game world) and the list of residents. When someone from the list of the residents enters the game, the rest of the data is loaded, which includes flags, room description and stored items.
+
+# MudProgs
+
+I've added some [[mudprog extensions|Mudprog extensions]] to make scripting a little nicer.
