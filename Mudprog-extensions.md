@@ -39,7 +39,7 @@ Generally speaking these enhancements are implemented without altering the origi
 
 # if-elif-else
 
-In the original mudprog language there's no concept of "else if". You don't strictly need it of course, but it can make the code hard to read as in the example at the top of the page. In our extended language we introduce ``elif``. Looking at the example at the top should make it obvious how it works.
+In the original mudprog language there's no concept of "else if". You don't strictly need it of course, but not having it can make the code hard to read as in the example at the top of the page. In our extended language we introduce ``elif``. Looking at the example at the top should make it obvious how it works.
 
 # if-and
 
