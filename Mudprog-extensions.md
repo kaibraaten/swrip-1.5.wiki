@@ -1,0 +1,58 @@
+This codebase has some extensions to the mudprog scripting language. Everything you need to know is documented here. It's fully backwards compatible, meaning all existing scripts will behave like before. There's no option to disable the extensions, because there wouldn't be any point to that.
+
+First let me ask a question. Which of the following snippets would you prefer?
+
+
+    if isimmort($n)
+        if level($n) > 10
+            if race($n) != wookiee
+              something
+            endif
+        endif
+    else
+        if class($n) == combat
+            somethingelse
+        else
+            if foo($n)
+              or bar($n)
+                yetsomethingelse
+            endif
+        endif
+    endif
+
+Or...
+
+    if isimmort($n)
+      and level($n) > 10
+      and race($n) != wookiee
+        something
+    elif class($n) == combat
+        somethingelse
+    elif foo($n)
+      or bar($n)
+        yetsomethingelse
+    endif
+
+I'm confident just about everyone would agree the second snippet is nicer. It's much easier to follow the logic.
+
+Generally speaking these enhancements are implemented without altering the original script driver engine. This is because it would be very risky. Instead new features are translated into old ones before the script is fed into the driver. In the above example, the second snippet is rewritten into the first one.
+
+# if-elif-else
+
+In the original mudprog language there's no concept of "else if". You don't strictly need it of course, but it can make the code hard to read as in the example at the top of the page. In our extended language we introduce ``elif``. Looking at the example at the top should make it obvious how it works.
+
+# if-and
+
+The original language has `if-or` but not `if-and`. See the example at the top to discover how `if-and` can improve your life.
+
+*Caution: In a real programming language you can mix ``and``/``or`` in the same expression. Don't do this in mudprogs, it's not supported.*
+
+# Comments
+Any line beginning with ``--`` is considered a comment.
+
+Example:
+
+    -- I'm a comment
+    mpecho $ Some clever echo.
+
+Note that you can't tack a comment to the end of another statement. Comments must be on its own line.
