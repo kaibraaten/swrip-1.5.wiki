@@ -63,3 +63,7 @@ The following things will probably never be implemented.
 
 * Ability to level up pets
 * Combat roles for pets. For instance you could have a tank pet that can hold the enemy's attention. This could be implemented trivially by using the `rescue` command from a specfun, or even a mudprog. 
+
+# User accounts
+
+I love having user accounts and I think any mud should have them. It's good to have access to all your characters in a single place. What if you forget the exact name of one of your characters? Then you're out of luck without a user account system.
