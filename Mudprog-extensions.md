@@ -67,4 +67,7 @@ This if check now also works with text strings like "sitting" in addition to num
 
 This if check now also works with text strings like "male", "female" and "neutral" in addition to numbers as before. Note that "neutral" and "undistinguished" are considered the same, so make your pick.
 
+# Negation operator
+
+This is a highly useful addition. It allows you to do things like ``if not isjedi($*)``. Note that it generally only works on ifchecks that are predicates, that is, ifchecks that only deal with true or false. So ``if ovnuminv(123) < 1`` won't work. I just don't see the point of supporting that since you can write the negation directly like this: ``if ovnuminv(123) >= 1``. Nothing bad happens if you tack on the ``not`` operator, but it won't do anything.
 
