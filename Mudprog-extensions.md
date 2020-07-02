@@ -81,4 +81,4 @@ This is an enhancement to make object progs more powerful. This check only works
 
 # opoload
 
-This is the same as mpoload, except that you'd call it in an object prog, and the loaded object would be put inside the object that has the prog.
+This is the same as ``mpoload``, except that you'd call it in an object prog, and the loaded object would be put inside the object that has the prog.
