@@ -89,7 +89,7 @@ This is the same as ``mpoload``, except that you'd call it in an object prog, an
 
 # Macros
 
-Possibly the most important extension on this list, macros help you write more modular code. Basically it allows you to write small snippets than can be reused in other scripts. Just like in C/C++ it's a straight forward text subsitution.
+Possibly the most important extension on this list, macros help you write more modular code. Basically it allows you to write small snippets than can be reused in other scripts. Just like in C/C++ it's a straight forward text subsitution. You can think of it like this. Whenever the preprocessor encounters a macro call, it will replace that call with the macro's body.
 
 Consider this macro:
 
@@ -112,3 +112,5 @@ Now you can use this in any script/mudprog, for instance a death prog, like this
     endif
 
 So whenever the mob dies, there's a 50% chance that it'll drop the one of the objects with vnum 4002, 1245, or 14508. Note the use of arguments, which is the key to reusability. ``$1`` is the first argument, ``$2`` is the second, etc. There's no upper limit.
+
+You can have macros in a global repository (more on that later), or you can define it inside a mudprog. The difference is that a local macro can only be accessed within that mudprog, while a global one can be accessed from anywhere.
