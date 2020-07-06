@@ -94,7 +94,7 @@ Possibly the most important extension on this list, macros help you write more m
 Consider this macro:
 
     --- Randomly drop one of three objects
-    def droploot
+    def drop_one_of
         if rand(33)
             mpoload $1
         elif rand(50)
@@ -103,3 +103,12 @@ Consider this macro:
             mpoload $3
         endif
     enddef
+
+Now you can use this in any script/mudprog, for instance a death prog, like this:
+
+    -- 50% chance of dropping something
+    if rand(50)
+        macro drop_one_of 4002 1245 14508
+    endif
+
+So whenever the mob dies, there's a 50% chance that it'll drop the one of the objects with vnum 4002, 1245, or 14508. Note the use of arguments, which is the key to reusability. ``$1`` is the first argument, ``$2`` is the second, etc. There's no upper limit.
