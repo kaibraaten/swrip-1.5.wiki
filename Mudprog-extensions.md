@@ -114,3 +114,5 @@ Now you can use this in any script/mudprog, for instance a death prog, like this
 So whenever the mob dies, there's a 50% chance that it'll drop the one of the objects with vnum 4002, 1245, or 14508. Note the use of arguments, which is the key to reusability. ``$1`` is the first argument, ``$2`` is the second, etc. There's no upper limit.
 
 You can have macros in a global repository (more on that later), or you can define it inside a mudprog. The difference is that a local macro can only be accessed within that mudprog, while a global one can be accessed from anywhere.
+
+You can use a macro from another macro, allowing you do create small building blocks. But be careful so you don't get circular dependencies. The code has safeguards against it so it won't freeze the mud in some eternal loop, but the script won't run.
