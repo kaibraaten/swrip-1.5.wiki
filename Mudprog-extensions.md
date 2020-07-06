@@ -89,7 +89,7 @@ This is the same as ``mpoload``, except that you'd call it in an object prog, an
 
 # Macros
 
-Possibly the most important extension on this list, macros help you write more modular code. Basically it allows you to write small snippets than can be reused in other scripts. Just like in C/C++ it's a straight forward text subsitution. You can think of it like this. Whenever the preprocessor encounters a macro call, it will replace that call with the macro's body.
+Possibly the most important extension on this list, macros help you write more modular code. Basically it allows you to write small snippets than can be reused in other scripts. Just like in C/C++ it's a straight forward text substitution. You can think of it like this. Whenever the preprocessor encounters a macro call, it will replace that call with the macro's body.
 
 Consider this macro:
 
