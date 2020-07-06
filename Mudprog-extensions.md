@@ -87,3 +87,19 @@ This is an enhancement to make object progs more powerful. This check only works
 
 This is the same as ``mpoload``, except that you'd call it in an object prog, and the loaded object would be put inside the object that has the prog.
 
+# Macros
+
+Possibly the most important extension on this list, macros help you write more modular code. Basically it allows you to write small snippets than can be reused in other scripts. Just like in C/C++ it's a straight forward text subsitution.
+
+Consider this macro:
+
+    --- Randomly drop one of three objects
+    def droploot
+        if rand(33)
+            mpoload $1
+        elif rand(50)
+            mpoload $2
+        else
+            mpoload $3
+        endif
+    enddef
