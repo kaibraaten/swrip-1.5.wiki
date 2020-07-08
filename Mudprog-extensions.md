@@ -85,7 +85,7 @@ This is an enhancement to make object progs more powerful. This check only works
 
 # opoload
 
-This is the same as ``mpoload``, except that you'd call it in an object prog, and the loaded object would be put inside the object that has the prog.
+This is the same as ``mpoload``, except that you'd call it in an object prog, and the loaded object will be put inside the object that has the prog.
 
 # Macros
 
@@ -93,7 +93,8 @@ Possibly the most important extension on this list, macros help you write more m
 
 Consider this macro:
 
-    --- Randomly drop one of three objects
+    -- Randomly drop one of three objects. Takes 3 arguments which must all be
+    -- vnums to objects.
     def drop_one_of
         if rand(33)
             mpoload $1
@@ -113,6 +114,33 @@ Now you can use this in any script/mudprog, for instance a death prog, like this
 
 So whenever the mob dies, there's a 50% chance that it'll drop the one of the objects with vnum 4002, 1245, or 14508. Note the use of arguments, which is the key to reusability. ``$1`` is the first argument, ``$2`` is the second, etc. There's no upper limit.
 
-You can have macros in a global repository (more on that later), or you can define it inside a mudprog. The difference is that a local macro can only be accessed within that mudprog, while a global one can be accessed from anywhere.
+You can use a macro from another macro, allowing you do create small building blocks. But be careful so you don't get circular dependencies. The code has safeguards against it so it won't freeze the mud in some permanent loop, but the script won't run.
 
-You can use a macro from another macro, allowing you do create small building blocks. But be careful so you don't get circular dependencies. The code has safeguards against it so it won't freeze the mud in some eternal loop, but the script won't run.
+### Global macros
+
+To use the same macro in multiple progs you need to put it in some global repository. You can do this with the ``macro`` command (in-game command, not the mudprog keyword with the same name). When you do ``macro add`` you will create a new entry in said repository. The entry is simply a text document, no magic beyond that. You can have one macro per entry, or you can alternatively have multiple macros in the same entry (ie, the same text document). It's purely a matter of organization and taste. Either way, all macros must be inside ``def-enddef`` blocks. Anything outside such blocks will be ignored.
+
+### Local macros
+
+In some cases you might prefer to keep a macro local to some specific mudprog. Just put the macro definition somewhere in the script:
+
+    if something
+        macro do_something
+    else
+        macro do_something_else
+    endif
+
+    def do_something
+        mpecho I'm doing something.
+    enddef
+
+    def do_something_else
+        mpecho I'm doing something else.
+    enddef
+
+Two gotchas: Firstly, don't put the macro definition in the middle of some other block. It will actually work in the current implementation, but it may not be supported in the future. And more importantly, it only makes your code more confusing. Secondly, put your macro definitions at the bottom of the script. There's a current bug what causes a crash if your script begins with a macro definition. I'll hopefully address that at some point, but it's not considered urgent.
+
+
+### Documentation
+
+Wherever you put your macro, I highly recommend attaching a comment in front of it, explaining its intent and any arguments it takes. See the start of this section for an example.
