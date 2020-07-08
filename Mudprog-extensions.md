@@ -1,4 +1,4 @@
-This codebase has some extensions to the mudprog scripting language. Everything you need to know is documented here. It's fully backwards compatible, meaning all existing scripts will behave like before. There's no option to disable the extensions, because there wouldn't be any point to that.
+This version of SWRiP has some extensions to the mudprog scripting language. Everything you need to know is documented here. It's fully backwards compatible, meaning all existing scripts will behave like before. There's no option to disable the extensions, because there wouldn't be any point to that.
 
 First let me ask a question. Which of the following snippets would you prefer?
 
