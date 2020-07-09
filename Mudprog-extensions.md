@@ -138,7 +138,7 @@ In some cases you might prefer to keep a macro local to some specific mudprog. J
         mpecho I'm doing something else.
     enddef
 
-Two gotchas: Firstly, don't put the macro definition in the middle of some other block. It will actually work in the current implementation, but it may not be supported in the future. And more importantly, it only makes your code more confusing. Secondly, put your macro definitions at the bottom of the script. There's a current bug what causes a crash if your script begins with a macro definition. I'll hopefully address that at some point, but it's not considered urgent.
+Two gotchas: Firstly, don't put the macro definition in the middle of some other block. It will actually work in the current implementation, but it may not be supported in the future. And more importantly, it only makes your code more confusing. Secondly, put your macro definitions at the bottom of the script. There's a current bug that causes a crash if your script begins with a macro definition. I'll hopefully address that at some point, but it's not considered urgent.
 
 
 ### Documentation
