@@ -63,6 +63,14 @@ Permadeath always was a huge source of conflict between players, and frequently 
 
 `> cset permadeath`
 
+# Drop equipment on defeat
+
+In the original code you would drop all your equipment when defeated, even when not killed. This always seemed weird to me, and I haven't seen anything like this in non-mud games, so I disabled it. If you actually die (as opposed to stunned/incapacitated/etc) your equipment will be transferred to your corpse.
+
+### Reverting to legacy behavior
+
+`> cset drop_on_defeat`
+
 # Choose Jedi on character generation
 
 This is the original SWR behavior. SWRiP, and indeed most MUDs I know of, have removed this option because they want the Force to be rare. I have changed back to stock SWR behavior.
