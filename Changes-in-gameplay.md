@@ -65,7 +65,7 @@ Permadeath always was a huge source of conflict between players, and frequently 
 
 # Drop equipment on defeat
 
-In the original code you would drop all your equipment when defeated, even when not killed. This always seemed weird to me, and I haven't seen anything like this in non-mud games, so I disabled it. If you actually die (as opposed to stunned/incapacitated/etc) your equipment will be transferred to your corpse.
+In the original code you would drop all your equipment when defeated, even when not killed. This always seemed weird to me, and I haven't seen anything like this in non-mud games, so I disabled it. The effect of being defeated now is that your equipment is unequipped, but otherwise stays in your inventory. If you actually die (as opposed to stunned/incapacitated/etc) your equipment will be transferred to your corpse.
 
 ### Reverting to legacy behavior
 
