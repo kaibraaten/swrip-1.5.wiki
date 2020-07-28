@@ -153,3 +153,13 @@ People often tell you that no two rooms should have the same description. Person
 then you don't get any sense of moving anywhere.
 
 However you feel about it, here's a handy little addition I made. If you write ``#<vnum>`` in the room description (and nothing else) you'll actually see \<vnum\>'s description when you type ``look``. So if you're in room 123, and you write ``#120`` in the room description, then you'll actually see room 120's description when standing in 123. If you edit 120's description, then the new version is automagically displayed instead. Great for sewers, deserts and other such places where identical room descriptions may be acceptable.
+
+# Top level
+
+Players' level is considered equal to his/her highest level ability. So if the ability they have highest level in is combat, and that level is 50, then the character is considered level 50.
+
+I have changed this behavior. I think it makes more sense if the level is based on the character's main ability class instead. So take the same scenario with combat level being 50. But now we make the character an engineer, and give them level 35 in engineering. Now they're considered level 35 because engineering is that character's main ability class, even if combat has higher level.
+
+### Reverting to legacy behavior
+
+`> cset toplevel`
