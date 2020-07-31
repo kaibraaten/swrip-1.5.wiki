@@ -2,6 +2,8 @@
 
 While I try to preserve the original gameplay as much as possible, I have made certain changes where I felt the original was too weird or unbalanced. Also, since I operated an SWRiP based mud in the past, I have a good sense of what simply doesn't work very well.
 
+Some of these changes don't actually concern gameplay at all, but rather are enhancements of immortal commands. If put them in this document anyway.
+
 In most cases it's possible to revert to the original behavior (I call this "legacy behavior" from now on) without recompiling as described below.
 
 # Clans/guilds
@@ -163,3 +165,30 @@ I have changed this behavior. I think it makes more sense if the level is based 
 ### Reverting to legacy behavior
 
 `> cset toplevel`
+
+# Room tags
+
+It's now possible to add a tag to a room and then refer to that tag instead of vnum in various commands.
+
+### Adding and removing tags
+
+Use the `redit` command for this. For instance `redit tag LarsHomestead` or `redit tag none`.
+
+### Displaying tags
+
+If you do `rlist tags` you'll get a list of the rooms that have tags in your current (assigned) area. The `rstat` command will show the tag of the current room.
+
+### Using tags
+
+To use a tag where you'd normally use a vnum, just prefix the tag with a hash character. For instance `#LastHomestead`.
+
+### Supported commands
+
+* goto
+* mpgoto
+* mpat
+* mpclosepassage
+* mpopenpassage
+* mptransfer
+
+For instance: `mptransfer $n #LarsHomestead`
