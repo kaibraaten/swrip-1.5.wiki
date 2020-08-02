@@ -186,6 +186,7 @@ To use a tag where you'd normally use a vnum, just prefix the tag with a hash ch
 
 * goto
 * at
+* transfer
 * mpgoto
 * mpat
 * mpclosepassage
