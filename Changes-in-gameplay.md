@@ -2,7 +2,7 @@
 
 While I try to preserve the original gameplay as much as possible, I have made certain changes where I felt the original was too weird or unbalanced. Also, since I operated an SWRiP based mud in the past, I have a good sense of what simply doesn't work very well.
 
-Some of these changes don't actually concern gameplay at all, but rather are enhancements of immortal commands. If put them in this document anyway.
+Some of these changes don't actually concern gameplay at all, but rather are enhancements of immortal commands. I put them in this document anyway.
 
 In most cases it's possible to revert to the original behavior (I call this "legacy behavior" from now on) without recompiling as described below.
 
