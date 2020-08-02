@@ -180,7 +180,7 @@ If you do `rlist tags` you'll get a list of the rooms that have tags in your cur
 
 ### Using tags
 
-To use a tag where you'd normally use a vnum, just prefix the tag with a hash character. For instance `#LastHomestead`.
+To use a tag where you'd normally use a vnum, just prefix the tag with a hash character. For instance `#LarsHomestead`.
 
 ### Supported commands
 
