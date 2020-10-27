@@ -30,3 +30,12 @@ Mob is fighting actor.
 def on_fight(mob, actor):
     pass
 ```
+
+### DEATH_PROG
+
+Mob is killed.
+
+```python
+def on_killed(mob, killer):
+    pass
+```
