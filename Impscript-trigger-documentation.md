@@ -4,7 +4,7 @@ To make integration as unintrusive as possible, I chose to piggyback onto the ex
 
 ## Mob event handler function signatures
 
-### ENTRY
+### ENTRY_PROG
 
 Mob enters a room.
 
@@ -13,11 +13,20 @@ def on_entry(mob, room):
     pass
 ```
 
-### GREET and ALL_GREET
+### GREET_PROG and ALL_GREET_PROG
 
-Someone enters room that mob is in.
+Actor enters room that mob is in.
 
 ```python
 def on_greet(mob, actor):
+    pass
+```
+
+### FIGHT_PROG
+
+Mob is fighting actor.
+
+```python
+def on_fight(mob, actor):
     pass
 ```
