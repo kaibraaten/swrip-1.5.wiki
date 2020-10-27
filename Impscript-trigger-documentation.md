@@ -39,3 +39,12 @@ Mob is killed.
 def on_killed(mob, killer):
     pass
 ```
+
+### RAND_PROG
+
+Called every 4 seconds.
+
+```python
+def on_rand(mob):
+    pass
+```
