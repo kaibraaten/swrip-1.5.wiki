@@ -4,7 +4,7 @@ To make integration as unintrusive as possible, I chose to piggyback onto the ex
 
 ## Mob event handler function signatures
 
-### ENTRY_PROG
+#### ENTRY_PROG
 
 Mob enters a room.
 
@@ -13,7 +13,7 @@ def on_entry(mob, room):
     pass
 ```
 
-### GREET_PROG and ALL_GREET_PROG
+#### GREET_PROG and ALL_GREET_PROG
 
 Actor enters room that mob is in.
 
@@ -22,7 +22,7 @@ def on_greet(mob, actor):
     pass
 ```
 
-### FIGHT_PROG
+#### FIGHT_PROG
 
 Mob is fighting actor.
 
@@ -31,7 +31,7 @@ def on_fight(mob, actor):
     pass
 ```
 
-### DEATH_PROG
+#### DEATH_PROG
 
 Mob is killed.
 
@@ -40,7 +40,7 @@ def on_killed(mob, killer):
     pass
 ```
 
-### RAND_PROG
+#### RAND_PROG
 
 Called every 4 seconds.
 
@@ -51,7 +51,7 @@ def on_rand(mob):
 
 ## Object event handler function signatures
 
-### RAND_PROG
+#### RAND_PROG
 
 Called every ```range(52, 87)``` seconds (average 70).
 
@@ -60,7 +60,7 @@ def on_rand(obj):
     pass
 ```
 
-### WEAR_PROG
+#### WEAR_PROG
 
 Actor wears obj. Important: The script is executed after the actor has successfully worn it, not before.
 
@@ -69,7 +69,7 @@ def on_wear(obj, actor):
     pass
 ```
 
-### REMOVE_PROG
+#### REMOVE_PROG
 
 Actor removes obj, ie. unequips it. Important: The script is executed after the actor has removed it, not before.
 
@@ -78,7 +78,7 @@ def on_remove(obj, actor):
     pass
 ```
 
-### USE_PROG
+#### USE_PROG
 
 Actor uses obj. If used on a character, ```victim``` will be that character, otherwise it will be ```None```.
 If used on another object, ```otherobj``` will be that object, otherwise it will be ```None```. This is relevant
