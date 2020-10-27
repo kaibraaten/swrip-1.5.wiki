@@ -7,6 +7,6 @@ To make integration as unintrusive as possible, I chose to piggyback onto the ex
 ### ENTRY
 Mob enters a room.
 ```python
-def on_entry(mob):
+def on_entry(mob, room):
    pass
 ```
