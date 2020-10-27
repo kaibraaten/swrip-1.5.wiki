@@ -48,3 +48,14 @@ Called every 4 seconds.
 def on_rand(mob):
     pass
 ```
+
+## Object event handler function signatures
+
+### RAND_PROG
+
+Called every n seconds.
+
+```python
+def on_rand(obj):
+    pass
+```
