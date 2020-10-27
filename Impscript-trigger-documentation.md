@@ -59,3 +59,12 @@ Called every ```range(52, 87)``` seconds (average 70).
 def on_rand(obj):
     pass
 ```
+
+### WEAR_PROG
+
+Actor wears obj. Important: The script is executed after the actor has successfully worn it, not before.
+
+```python
+def on_wear(obj, actor):
+    pass
+```
