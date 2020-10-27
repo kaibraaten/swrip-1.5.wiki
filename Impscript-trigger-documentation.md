@@ -53,7 +53,7 @@ def on_rand(mob):
 
 ### RAND_PROG
 
-Called every n seconds.
+Called every ```range(52, 87)``` seconds (average 70).
 
 ```python
 def on_rand(obj):
