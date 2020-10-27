@@ -68,3 +68,15 @@ Actor wears obj. Important: The script is executed after the actor has successfu
 def on_wear(obj, actor):
     pass
 ```
+
+### USE_PROG
+
+Actor uses obj. If used on a character, ```victim``` will be that character, otherwise it will be ```None```.
+If used on another object, ```otherobj``` will be that object, otherwise it will be ```None```. This is relevant
+for things that can have target. Devices can be used on both characters and objects. Staffs and wands can be
+used on characters. Any other item type that triggers USE_PROG will only use ```obj``` and ```actor```.
+
+```python
+def on_use(obj, actor, victim, otherobj):
+    pass
+```
