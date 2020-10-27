@@ -69,6 +69,15 @@ def on_wear(obj, actor):
     pass
 ```
 
+### REMOVE_PROG
+
+Actor removes obj, ie. unequips it. Important: The script is executed after the actor has removed it, not before.
+
+```python
+def on_remove(obj, actor):
+    pass
+```
+
 ### USE_PROG
 
 Actor uses obj. If used on a character, ```victim``` will be that character, otherwise it will be ```None```.
