@@ -13,7 +13,7 @@ def on_entry(mob, room):
     pass
 ```
 
-### GREET
+### GREET and ALL_GREET
 
 Someone enters room that mob is in.
 
