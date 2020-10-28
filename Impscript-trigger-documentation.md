@@ -162,3 +162,21 @@ def on_greet(obj, actor):
 def on_get(obj, actor):
     pass
 ```
+
+#### PUSH_PROG
+
+``actor`` pushes ``obj``, where ``obj`` is a switch, lever, pullchain or button. Will only execute if the object is in the "down/out" state.
+
+```python
+def on_push(obj, actor):
+    pass
+```
+
+#### PULL_PROG
+
+``actor`` pulls ``obj``, where ``obj`` is a switch, lever, pullchain or button. Will only execute if the object is in the "up/in" state.
+
+```python
+def on_pull(obj, actor):
+    pass
+```
