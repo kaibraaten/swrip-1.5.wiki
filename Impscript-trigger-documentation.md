@@ -89,3 +89,12 @@ used on characters. Any other item type that triggers USE_PROG will only use ```
 def on_use(obj, actor, victim, otherobj):
     pass
 ```
+
+#### EXA_PROG
+
+Actor examines obj.
+
+```python
+def on_examine(obj, actor):
+    pass
+```
