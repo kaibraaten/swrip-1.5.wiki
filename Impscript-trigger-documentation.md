@@ -144,3 +144,12 @@ def on_drop(obj, actor):
 def on_zap(obj, actor):
     pass
 ```
+
+#### GREET_PROG
+
+``actor`` enters room where ``obj`` is located. It will ONLY be executed if the object is in the room itself. It will NOT be executed if the object is in someone's inventory.
+
+```python
+def on_greet(obj, actor):
+    pass
+```
