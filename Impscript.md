@@ -21,10 +21,22 @@ func_from_tools()
 
 Why the odd syntax? This is to be compatible with Python. If we did just ``import tools`` then you would need to call code like this: ``tools.func_from_tools()``. But that isn't supported in Imp. By using ``from tools import *`` we get the result we want while staying compatible with Python.
 
-Btw, you can have a subdirectories so you can organize things as you want. For instance, if you have a script ``data/scripts/a/b/foo.py`` you could import that with ``from a.b.foo import *``
+Btw, you can have subdirectories so you can organize things as you want. For instance, if you have a script ``data/scripts/a/b/foo.py`` you could import that with ``from a.b.foo import *``
 
 
 # Function library
 
 The Imp standard library is [documented elsewhere](https://github.com/kaibraaten/swrip-1.5/tree/master/libs/imp). Let's talk about the mud library instead.
 
+### characters
+
+Get a list of all characters in a room.
+
+```python
+def rand(room):
+    for c in characters(room):
+        if isnpc(c):
+            echo(c, "You're a mobile.")
+        else:
+            echo(c, "You're a player character.")
+```
