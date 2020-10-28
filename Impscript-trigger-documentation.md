@@ -159,6 +159,6 @@ def on_greet(obj, actor):
 ``actor`` picks up ``obj``.
 
 ```python
-def on_greet(obj, actor):
+def on_get(obj, actor):
     pass
 ```
