@@ -77,6 +77,16 @@ def on_give(mob, actor, obj):
     pass
 ```
 
+#### SPEECH_PROG
+
+``mob`` reacts to ``actor`` saying ``txt``.
+
+```python
+def on_speech(mob, actor, txt):
+    pass
+```
+
+
 ## Object event handler function signatures
 
 #### WEAR_PROG
