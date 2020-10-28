@@ -59,14 +59,23 @@ def on_bribe(mob, actor, amount):
     pass
 ```
 
-## Object event handler function signatures
+#### BRIBE_PROG
 
-#### RAND_PROG
-
-Called every ``range(52, 87)`` seconds (average 70).
+``actor`` gave ``amount`` credits to ``mob``. Required amount is already defined in the trigger, so why have it as a parameter here? Because the trigger will execute the script on any amount >= the required amount. By having it as a parameter to ``on_bribe`` you get more possibilities, such as different reactions for different amounts given.
 
 ```python
-def on_rand(obj):
+def on_bribe(mob, actor, amount):
+    pass
+```
+
+## Object event handler function signatures
+
+#### HITPRCNT_PROG
+
+When reaching a certain hit percent (as defined in the trigger) while fighting ´´enemy´´, ´´mob´´ will execute this script. It will be executed every combat round as long as ´´mob´´'s hit percent it below the treshold.
+
+```python
+def on_hitpercent(mob, enemy):
     pass
 ```
 
