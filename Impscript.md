@@ -34,11 +34,11 @@ Get a list of all characters in a room.
 
 ```python
 def rand(room):
-    for c in characters(room):
-        if isnpc(c):
-            echo(c, "You're a mobile.")
+    for ch in characters(room):
+        if isnpc(ch):
+            echo(ch, "You're a mobile.")
         else:
-            echo(c, "You're a player character.")
+            echo(ch, "You're a player character.")
 ```
 
 ### echo(target, message)
