@@ -2,7 +2,7 @@
 
 To make integration as unintrusive as possible, I chose to piggyback onto the existing trigger functions from the legacy mudprog system rather than introducing new code in every place a trigger is called.
 
-Adding a trigger is no different from before. You use ``mpedit``, ``opedit`` and ``rpedit`` just the way you're used to. But when dropping into the editor you will be writing an Imp script instead of a mudprog. Inside that script you must have a function with the correct name and signature for the trigger type you're added. These are documented below.
+Adding a trigger is no different from before. You use ``mpedit``, ``opedit`` and ``rpedit`` just the way you're used to. But when dropping into the editor you will be writing an Imp script instead of a mudprog. Inside that script you must have a function with the correct name and signature for the trigger type you're adding. These are documented below.
 
 Example:
 We want to add some spice when a character wears a particular belt. Let's say this belt has vnum 123.
