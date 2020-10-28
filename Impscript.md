@@ -5,3 +5,26 @@ I've always felt scripting is important in rpg type games. I've also always felt
 But then I took a course where we had to write an interpreter for a mini-version of Python. So I figured it might be nice to port this code to C++ and see if I can successfully integrate it into the mud. And that's exactly what I've done. I call the language Imp (Improved MudProgs). It's a subset of Python. You can [read more about it](https://github.com/kaibraaten/swrip-1.5/tree/master/libs/imp) in the Imp library section.
 
 In the following we will discuss the mud-specific extensions to Imp.
+
+# Using Imp in triggers
+
+This topic [[has its own page|Impscript trigger documentation]].
+
+# Importing a script from another script
+
+This is partially supported. Any scripts stored in the ``data/scripts`` directory can be imported. Let's say you have a file ``data/scripts/tools.py``. To access everything in that script use the following statement in your script:
+
+```python
+from tools import *
+func_from_tools()
+```
+
+Why the odd syntax? This is to be compatible with Python. If we did just ``import tools`` then you would need to call code like this: ``tools.func_from_tools()``. But that isn't supported in Imp. By using ``from tools import *`` we get the result we want while staying compatible with Python.
+
+Btw, you can have a subdirectories so you can organize things as you want. For instance, if you have a script ``data/scripts/a/b/foo.py`` you could import that with ``from a.b.foo import *``
+
+
+# Function library
+
+The Imp standard library is [documented elsewhere](https://github.com/kaibraaten/swrip-1.5/tree/master/libs/imp). Let's talk about the mud library instead.
+
