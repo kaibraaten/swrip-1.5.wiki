@@ -317,3 +317,12 @@ Will only trigger if there's a player character in the room. Called every 52-87 
 def on_rand(room):
     pass
 ```
+
+#### SPEECH_PROG
+
+``actor`` says ``txt`` in ``room``.
+
+```python
+def on_speech(room, actor, txt):
+    pass
+```
