@@ -117,3 +117,21 @@ def on_junk(obj, actor):
 def on_damage(obj):
     pass
 ```
+
+#### REPAIR_PROG
+
+``obj`` was repaired at a repairshop.
+
+```python
+def on_repair(obj, owner):
+    pass
+```
+
+#### DROP_PROG
+
+``obj`` was dropped by ``actor``.
+
+```python
+def on_drop(obj, actor):
+    pass
+```
