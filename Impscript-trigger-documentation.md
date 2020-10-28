@@ -61,7 +61,7 @@ def on_bribe(mob, actor, amount):
 
 #### HITPRCNT_PROG
 
-When reaching a certain hit percent (as defined in the trigger) while fighting ´´enemy´´, ´´mob´´ will execute this script. It will be executed every combat round as long as ´´mob´´'s hit percent it below the treshold.
+When reaching a certain hit percent (as defined in the trigger) while fighting ``enemy``, ``mob`` will execute this script. It will be executed every combat round as long as ``mob``'s hit percent it below the treshold.
 
 ```python
 def on_hitpercent(mob, enemy):
