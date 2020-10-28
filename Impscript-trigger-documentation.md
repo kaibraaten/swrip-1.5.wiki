@@ -326,3 +326,21 @@ def on_rand(room):
 def on_speech(room, actor, txt):
     pass
 ```
+
+#### HOUR_PROG
+
+*Must look into this trigger.*
+
+```python
+def on_hour(room):
+    pass
+```
+
+#### TIME_PROG
+
+*Must look into this trigger.*
+
+```python
+def on_time(room):
+    pass
+```
