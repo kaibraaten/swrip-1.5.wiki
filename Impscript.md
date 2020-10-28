@@ -28,7 +28,7 @@ Btw, you can have subdirectories so you can organize things as you want. For ins
 
 The Imp standard library is [documented elsewhere](https://github.com/kaibraaten/swrip-1.5/tree/master/libs/imp). Let's talk about the mud library instead.
 
-### characters
+### characters(room)
 
 Get a list of all characters in a room.
 
@@ -40,3 +40,19 @@ def rand(room):
         else:
             echo(c, "You're a player character.")
 ```
+
+### echo(target, message)
+
+If ``target`` is a room, then ``message`` goes to everyone in that room. If ``target`` is a character, then ``message`` goes to that character only. ``message`` must be a string.
+
+### echoaround(source, message)
+
+If ``source`` is a character, then ``message`` goes to everyone else in the room. If ``source`` is an object and it is carried by someone, then ``message`` will go to them. If it's not being carried by anyone, then ``message`` goes to all characters in the room. ``message`` must be a string.
+
+### exit()
+
+This overrides ``exit()`` from the standard library. That one would cause the entire mud to shut down. This replacement causes the script to abort instead, which is what you probably expect. Any arguments you give are ignored.
+
+### inroom(entity)
+
+If ``entity`` is a character, then return the room he/she is in. If ``entity`` is an object and it's in a room, then return that room. If it's not in a room, then return ``None``. "Not in a room" means it's either being carried, or is inside another object.
