@@ -290,3 +290,12 @@ def on_rest(room, actor):
 def on_fight(room, actor):
     pass
 ```
+
+#### RDEATH_PROG
+
+``victim`` was killed by ``killer`` in ``room``.
+
+```python
+def on_death(room, victim, killer):
+    pass
+```
