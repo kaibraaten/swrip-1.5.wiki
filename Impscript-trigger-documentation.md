@@ -6,7 +6,7 @@ To make integration as unintrusive as possible, I chose to piggyback onto the ex
 
 #### ENTRY_PROG
 
-Mob enters a room.
+```mob``` enters ```room```.
 
 ```python
 def on_entry(mob, room):
@@ -15,7 +15,7 @@ def on_entry(mob, room):
 
 #### GREET_PROG and ALL_GREET_PROG
 
-Actor enters room that mob is in.
+```actor``` enters room that ```mob``` is in.
 
 ```python
 def on_greet(mob, actor):
@@ -24,7 +24,7 @@ def on_greet(mob, actor):
 
 #### FIGHT_PROG
 
-Mob is fighting actor.
+```mob``` is fighting ```actor```.
 
 ```python
 def on_fight(mob, actor):
@@ -33,7 +33,7 @@ def on_fight(mob, actor):
 
 #### DEATH_PROG
 
-Mob is killed.
+```mob``` is killed.
 
 ```python
 def on_killed(mob, killer):
@@ -62,7 +62,7 @@ def on_rand(obj):
 
 #### WEAR_PROG
 
-Actor wears obj. Important: The script is executed after the actor has successfully worn it, not before.
+```actor``` wears ```obj```. Important: The script is executed after the actor has successfully worn it, not before.
 
 ```python
 def on_wear(obj, actor):
@@ -71,7 +71,7 @@ def on_wear(obj, actor):
 
 #### REMOVE_PROG
 
-Actor removes obj, ie. unequips it. Important: The script is executed after the actor has removed it, not before.
+```actor``` removes ```obj```, ie. unequips it. Important: The script is executed after the actor has removed it, not before.
 
 ```python
 def on_remove(obj, actor):
@@ -80,7 +80,7 @@ def on_remove(obj, actor):
 
 #### USE_PROG
 
-Actor uses obj. If used on a character, ```victim``` will be that character, otherwise it will be ```None```.
+```actor``` uses ```obj```. If used on a character, ```victim``` will be that character, otherwise it will be ```None```.
 If used on another object, ```otherobj``` will be that object, otherwise it will be ```None```. This is relevant
 for things that can have target. Devices can be used on both characters and objects. Staffs and wands can be
 used on characters. Any other item type that triggers USE_PROG will only use ```obj``` and ```actor```.
@@ -92,7 +92,7 @@ def on_use(obj, actor, victim, otherobj):
 
 #### EXA_PROG
 
-Actor examines obj.
+```actor``` examines ```obj```.
 
 ```python
 def on_examine(obj, actor):
@@ -101,7 +101,7 @@ def on_examine(obj, actor):
 
 #### SAC_PROG
 
-Actor junks obj. Only used in do_junk, which is currently a level 105 command.
+```actor``` junks ```obj```. Only used in ```do_junk```, which is currently a level 105 command.
 
 ```python
 def on_junk(obj, actor):
