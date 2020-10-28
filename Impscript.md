@@ -47,7 +47,7 @@ If ``target`` is a room, then ``message`` goes to everyone in that room. If ``ta
 
 ### echoaround(source, message)
 
-If ``source`` is a character, then ``message`` goes to everyone else in the room. If ``source`` is an object and it is carried by someone, then ``message`` will go to them. If it's not being carried by anyone, then ``message`` goes to all characters in the room. ``message`` must be a string.
+If ``source`` is a character, then ``message`` goes to everyone else in the room. If ``source`` is an object and it is carried by someone, then ``message`` will go to them. If it's not being carried by anyone, but rather is in a room, then ``message`` goes to all characters in the room. If it's not being carried, and not in a room, then it must be inside another object, and nobody will receive the message. ``message`` must be a string.
 
 ### exit()
 
