@@ -135,3 +135,12 @@ def on_repair(obj, owner):
 def on_drop(obj, actor):
     pass
 ```
+
+#### ZAP_PROG
+
+``obj`` zapped ``actor``. "Zap" means that the actor is forced to drop the object. This can happen if the character is evil, and the object has the anti-evil flag. Same thing with good and neutral. This can happen when trying to equip the object. It can also happen if the actor's alignment changes during combat.
+
+```python
+def on_zap(obj, actor):
+    pass
+```
