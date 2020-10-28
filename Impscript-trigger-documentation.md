@@ -272,3 +272,12 @@ def on_enter(room, actor):
 def on_sleep(room, actor):
     pass
 ```
+
+#### REST_PROG
+
+``actor`` starts resting in ``room`` using the ``rest`` command.
+
+```python
+def on_rest(room, actor):
+    pass
+```
