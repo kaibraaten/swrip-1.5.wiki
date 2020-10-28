@@ -56,3 +56,37 @@ This overrides ``exit()`` from the standard library. That one would cause the en
 ### inroom(entity)
 
 If ``entity`` is a character, then return the room he/she is in. If ``entity`` is an object and it's in a room, then return that room. If it's not in a room, then return ``None``. "Not in a room" means it's either being carried, or is inside another object.
+
+### isnpc(ch)
+
+Return ``True`` if ``ch`` is an NPC. Otherwise return ``False``.
+
+### objects(entity)
+
+If ``entity`` is a character, return list of all objects they carry. If ``entity`` is an object, then return list of all objects it contains. If ``entity`` is a room, return list of all objects in that room.
+
+### random(list)
+
+Pick a random element from a list. Combine with the ``range()`` function to generate random numbers.
+
+```python
+   words = ["sheep", "are", "wooly"]
+   a = random(words)
+   percent = random(range(1, 101))
+```
+
+### say(actor, text)
+
+Make ``actor`` say ``text``.
+
+### vnum(entity)
+
+Get the vnum of npc, object or room. If used on a player it will return ``None``.
+
+### wait(seconds)
+
+Halts the script for a duration. ``seconds`` must be a float. Values less than 0.25 are pointless since the game loop runs 4 times per second.
+
+```python
+
+```
