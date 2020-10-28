@@ -243,3 +243,23 @@ def on_pull(obj, actor):
 def on_speech(obj, actor, txt):
     pass
 ```
+
+## Room event handler function signatures
+
+#### LEAVE_PROG
+
+``actor`` leaves ``room``. Important note: The script is executed BEFORE the character leaves, so he/she is actually still in the old room.
+
+```python
+def on_leave(room, actor):
+    pass
+```
+
+#### ENTER_PROG
+
+``actor`` enters ``room``.
+
+```python
+def on_enter(room, actor):
+    pass
+```
