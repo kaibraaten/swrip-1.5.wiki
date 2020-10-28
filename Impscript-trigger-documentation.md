@@ -98,3 +98,12 @@ Actor examines obj.
 def on_examine(obj, actor):
     pass
 ```
+
+#### SAC_PROG
+
+Actor junks obj. Only used in do_junk, which is currently a level 105 command.
+
+```python
+def on_junk(obj, actor):
+    pass
+```
