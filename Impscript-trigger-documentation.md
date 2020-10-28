@@ -281,3 +281,12 @@ def on_sleep(room, actor):
 def on_rest(room, actor):
     pass
 ```
+
+#### RFIGHT_PROG
+
+``actor`` is fighting in ``room``. Executed every combat round.
+
+```python
+def on_fight(room, actor):
+    pass
+```
