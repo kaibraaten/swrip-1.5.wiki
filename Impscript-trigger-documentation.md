@@ -52,7 +52,7 @@ def on_rand(mob):
 
 #### BRIBE_PROG
 
-``actor`` gave ``amount`` credits to ``mob``.
+``actor`` gave ``amount`` credits to ``mob``. Required amount is already defined in the trigger, so why have it as a parameter here? Because the trigger will execute the script on any amount >= the required amount. By having it as a parameter to ``on_bribe`` you get more possibilities, such as different reactions for different amounts given.
 
 ```python
 def on_bribe(mob, actor, amount):
