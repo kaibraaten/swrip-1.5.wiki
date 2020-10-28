@@ -107,3 +107,12 @@ Actor junks obj. Only used in do_junk, which is currently a level 105 command.
 def on_junk(obj, actor):
     pass
 ```
+
+#### DAMAGE_PROG
+
+```obj``` takes damage.
+
+```python
+def on_damage(obj):
+    pass
+```
