@@ -180,3 +180,12 @@ def on_push(obj, actor):
 def on_pull(obj, actor):
     pass
 ```
+
+#### SPEECH_PROG
+
+``obj`` reacts to ``actor`` saying ``txt``.
+
+```python
+def on_speech(obj, actor, txt):
+    pass
+```
