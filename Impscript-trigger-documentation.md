@@ -263,3 +263,12 @@ def on_leave(room, actor):
 def on_enter(room, actor):
     pass
 ```
+
+#### SLEEP_PROG
+
+``actor`` goes to sleep in ``room`` using the ``sleep`` command.
+
+```python
+def on_sleep(room, actor):
+    pass
+```
