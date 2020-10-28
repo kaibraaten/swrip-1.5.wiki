@@ -85,7 +85,7 @@ Get the vnum of npc, object or room. If used on a player it will return ``None``
 
 ### wait(seconds)
 
-Halts the script for a duration before moving on to the next line. ``seconds`` must be a float. Values less than 0.25 are pointless since the game loop runs 4 times per second.
+Halts the script for a duration before moving on to the next statement. ``seconds`` must be a float. Values less than 0.25 are pointless since the game loop runs 4 times per second.
 
 ```python
 def myfunc():
