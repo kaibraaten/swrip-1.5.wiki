@@ -50,6 +50,15 @@ def on_rand(mob):
     pass
 ```
 
+#### BRIBE_PROG
+
+``actor`` gave ``amount`` credits to ``mob``.
+
+```python
+def on_bribe(mob, actor, amount):
+    pass
+```
+
 ## Object event handler function signatures
 
 #### RAND_PROG
