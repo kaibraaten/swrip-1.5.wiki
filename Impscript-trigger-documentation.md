@@ -86,6 +86,32 @@ def on_speech(mob, actor, txt):
     pass
 ```
 
+#### SCRIPT_PROG
+
+Executed every 4 seconds. In legacy mudprogs the script will be executed one line at a time, every 4 seconds. In Impscript it does not execute one line at a time. So SCRIPT_PROG really works like RAND_PROG with argument 100. You can easily emulate SCRIPT_PROG using the ``wait()`` function.
+
+```python
+def on_script(mob):
+    pass
+```
+
+#### HOUR_PROG
+
+*Must look into this trigger.*
+
+```python
+def on_hour(mob):
+    pass
+```
+
+#### TIME_PROG
+
+*Must look into this trigger.*
+
+```python
+def on_time(mob):
+    pass
+```
 
 ## Object event handler function signatures
 
