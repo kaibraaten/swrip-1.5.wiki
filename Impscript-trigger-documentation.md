@@ -1,7 +1,7 @@
 ## Introduction
 
 To make integration as unintrusive as possible, I chose to piggyback onto the existing trigger functions from the legacy mudprog system rather than introducing new code in every place a trigger is called.
- 
+
 
 ## Mob event handler function signatures
 
@@ -114,6 +114,15 @@ def on_time(mob):
 ```
 
 ## Object event handler function signatures
+
+#### RAND_PROG
+
+Called every 52-87 seconds (70 average, aka a "tick").
+
+```python
+def on_rand(obj):
+    pass
+```
 
 #### WEAR_PROG
 
@@ -297,5 +306,14 @@ def on_fight(room, actor):
 
 ```python
 def on_death(room, victim, killer):
+    pass
+```
+
+#### RAND_PROG
+
+Will only trigger if there's a player character in the room. Called every 52-87 seconds (70 average, aka a "tick").
+
+```python
+def on_rand(room):
     pass
 ```
