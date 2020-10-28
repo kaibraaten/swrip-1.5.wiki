@@ -153,3 +153,12 @@ def on_zap(obj, actor):
 def on_greet(obj, actor):
     pass
 ```
+
+#### GET_PROG
+
+``actor`` picks up ``obj``.
+
+```python
+def on_greet(obj, actor):
+    pass
+```
