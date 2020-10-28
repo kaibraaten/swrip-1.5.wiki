@@ -68,6 +68,15 @@ def on_hitpercent(mob, enemy):
     pass
 ```
 
+#### GIVE_PROG
+
+``actor`` gave ``obj`` to ``mob``.
+
+```python
+def on_give(mob, actor, obj):
+    pass
+```
+
 ## Object event handler function signatures
 
 #### WEAR_PROG
