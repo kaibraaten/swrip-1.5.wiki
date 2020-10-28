@@ -2,6 +2,23 @@
 
 To make integration as unintrusive as possible, I chose to piggyback onto the existing trigger functions from the legacy mudprog system rather than introducing new code in every place a trigger is called.
 
+Adding a trigger is no different from before. You use ``mpedit``, ``opedit`` and ``rpedit`` just the way you're used to. But when dropping into the editor you will be writing an Imp script instead of a mudprog. Inside that script you must have a function with the correct name and signature for the trigger type you're added. These are documented below.
+
+Example:
+We want to add some spice when a character wears a particular belt. Let's say this belt has vnum 123.
+
+``> opedit 123 add wear 100``
+
+In the editor you will do this:
+```python
+def on_wear(obj, actor):
+    wait(1.0) # wait 1 second before continuing
+    echo(actor, str(obj) + " feels a bit tight around your waist.")
+```
+
+And that's all there is to it. If you don't add a function with the correct name and/or signature then you will get a runtime error.
+
+Oh, and by the way. The old mudprogs still work, but you can't add new ones. Any new trigger script you add will be interpreted as an Imp script. You can still edit existing mudprogs, though.
 
 ## Mob event handler function signatures
 
