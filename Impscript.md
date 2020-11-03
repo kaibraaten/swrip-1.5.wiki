@@ -24,7 +24,7 @@ Why the odd syntax? This is to be compatible with Python. If we did just ``impor
 Btw, you can have subdirectories so you can organize things as you want. For instance, if you have a script ``data/scripts/a/b/foo.py`` you could import that with ``from a.b.foo import *``
 
 
-# Function library
+# Mud function library
 
 The Imp standard library is [documented elsewhere](https://github.com/kaibraaten/swrip-1.5/tree/master/libs/imp). Let's talk about the mud library instead.
 
