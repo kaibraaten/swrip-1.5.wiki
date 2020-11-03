@@ -85,13 +85,29 @@ def on_greet(mob, actor):
 
 If ``entity`` is a character, then return the room he/she is in. If ``entity`` is an object and it's in a room, then return that room. If it's not in a room, then return ``None``. "Not in a room" means it's either being carried, or is inside another object.
 
-### isnpc(ch)
+### isfighting(actor, enemy)
 
-Return ``True`` if ``ch`` is an NPC. Otherwise return ``False``.
+Return ``True`` if ``actor`` is currently engaged in combat against ``enemy``. Otherwise return ``False``.
+
+### isjedi(actor)
+
+Return ``True`` if ``actor`` is a Force user. In this context being a Jedi is defined as having frc stat > 0. Alignment is not a factor despite using the term "jedi".
+
+### isnpc(actor)
+
+Return ``True`` if ``actor`` is an NPC. Otherwise return ``False``.
+
+### level(actor)
+
+If ``actor`` is a player character, return level of his/her main ability. If immortal, then return immortal level. Otherwise, if NPC, return its normal level.
 
 ### objects(entity)
 
 If ``entity`` is a character, return list of all objects they carry. If ``entity`` is an object, then return list of all objects it contains. If ``entity`` is a room, return list of all objects in that room.
+
+### objtype(obj)
+
+Return item type of ``obj`` as a string.
 
 ### random(list)
 
@@ -106,6 +122,26 @@ Pick a random element from a list. Combine with the ``range()`` function to gene
 ### say(actor, text)
 
 Make ``actor`` say ``text``.
+
+### skill(actor, skillname)
+
+Return skill level that ``actor`` has in ``skillname``. If ``skillname`` doesn't exist then script aborts with runtime error.
+For npcs the skill level is equal to its level.
+
+### spawnobj(vnum [, timer])
+
+Create a new instance of an object. Note that the new object is not placed in the current room, since this scripting system has no notion of "current room". You'll need to place it with the ``transfer()`` function. Return a reference to this new object.
+
+```python
+def on_greet(mob, actor):
+    obj = spawnobj(1234)
+    transfer(obj, actor)
+```
+
+### transfer(entity, container)
+
+Move ``entity`` into ``container``. If ``entity`` is an object, then ``container`` can be a room, character, or another object.
+If ``entity`` is a character, then ``container`` must be a room.
 
 ### vnum(entity)
 
