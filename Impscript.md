@@ -33,13 +33,19 @@ The Imp standard library is [documented elsewhere](https://github.com/kaibraaten
 Get a list of all characters in a room.
 
 ```python
-def rand(room):
+def on_rand(room):
     for ch in characters(room):
         if isnpc(ch):
             echo(ch, "You're a mobile.")
         else:
             echo(ch, "You're a player character.")
 ```
+
+### count(object)
+
+Return number of object in a stack of objects. For instance: Character has "a medpac (3)" in inventory. This function would return 3.
+
+
 
 ### echo(target, message)
 
@@ -49,9 +55,31 @@ If ``target`` is a room, then ``message`` goes to everyone in that room. If ``ta
 
 If ``source`` is a character, then ``message`` goes to everyone else in the room. If ``source`` is an object and it is carried by someone, then ``message`` will go to them. If it's not being carried by anyone, but rather is in a room, then ``message`` goes to all characters in the room. If it's not being carried, and not in a room, then it must be inside another object, and nobody will receive the message. ``message`` must be a string.
 
+### equip(actor, obj)
+
+Make ``actor`` equip/wield ``obj``. ``actor`` must already have ``obj`` in inventory or a runtime error is raised.
+
+### equipped(obj)
+
+Return ``True`` if ``obj`` is equipped by someone. Otherwise return ``False``.
+
 ### exit()
 
 This overrides ``exit()`` from the standard library. That one would cause the entire mud to shut down. This replacement causes the script to abort instead, which is what you probably expect. Any arguments you give are ignored.
+
+### getroom(vnum)
+
+Return reference to a room object. ``vnum`` must be an integer > 0. If no room has vnum ``vnum``, then script is aborted with runtime error. This is because having scripts silently fail is a bad idea.
+
+## interpret(actor, command)
+
+Can be used to do actions that aren't directly supported by the scripting language. But be careful. You may not easily be able to determine the results of that action.
+
+```python
+def on_greet(mob, actor):
+    if not isnpc(actor):
+        interpret(mob, "tell " + str(actor) + " I don't know if you will receive this message.")
+```
 
 ### inroom(entity)
 
