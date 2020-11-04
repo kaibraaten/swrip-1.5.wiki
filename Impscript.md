@@ -67,6 +67,10 @@ Return ``True`` if ``obj`` is equipped by someone. Otherwise return ``False``.
 
 This overrides ``exit()`` from the standard library. That one would cause the entire mud to shut down. This replacement causes the script to abort instead, which is what you probably expect. Any arguments you give are ignored.
 
+### getdata(actor, key)
+
+Retrieve data that was previously stored with ``setdata()``.
+
 ### getroom(vnum)
 
 Return reference to a room object. ``vnum`` must be an integer > 0. If no room has vnum ``vnum``, then script is aborted with runtime error. This is because having scripts silently fail is a bad idea.
@@ -122,6 +126,16 @@ Pick a random element from a list. Combine with the ``range()`` function to gene
 ### say(actor, text)
 
 Make ``actor`` say ``text``.
+
+### setdata(actor, key, value)
+
+This will store Imp values on a character. In the case of player characters and pets the values are permanent. In the case of regular mobs, the values live until the mob dies, or a reboot.
+
+``value`` can be a None, bool, integer, float, string, list or dictionary. If you try to save any other types you will get a runtime error. This works recursively, such that if ``value`` is a list or dict it must only contain valid types as well.
+
+This feature is intended to be used for quests, but you can use it for anything you want of course. Be adviced that if ``key`` already exists then the new one will overwrite it. So put some effort into making keys unique.
+
+See also ``getdata()``.
 
 ### skill(actor, skillname)
 
