@@ -28,6 +28,10 @@ Btw, you can have subdirectories so you can organize things as you want. For ins
 
 The Imp standard library is [documented elsewhere](https://github.com/kaibraaten/swrip-1.5/tree/master/libs/imp). Let's talk about the mud library instead.
 
+### addcredits(actor, amount)
+
+Give ``actor`` some money.
+
 ### characters(room)
 
 Get a list of all characters in a room.
@@ -63,6 +67,10 @@ Make ``actor`` equip/wield ``obj``. ``actor`` must already have ``obj`` in inven
 
 Return ``True`` if ``obj`` is equipped by someone. Otherwise return ``False``.
 
+### error(message)
+
+Abort the script and write ``message`` to the log.
+
 ### exit()
 
 This overrides ``exit()`` from the standard library. That one would cause the entire mud to shut down. This replacement causes the script to abort instead, which is what you probably expect. Any arguments you give are ignored.
@@ -75,6 +83,10 @@ Retrieve data that was previously stored with ``setdata()``.
 
 Return reference to a room object. ``vnum`` must be an integer > 0. If no room has vnum ``vnum``, then script is aborted with runtime error. This is because having scripts silently fail is a bad idea.
 
+### inroom(entity)
+
+If ``entity`` is a character, then return the room he/she is in. If ``entity`` is an object and it's in a room, then return that room. If it's not in a room, then return ``None``. "Not in a room" means it's either being carried, or is inside another object.
+
 ## interpret(actor, command)
 
 Can be used to do actions that aren't directly supported by the scripting language. But be careful. You may not easily be able to determine the results of that action.
@@ -84,10 +96,6 @@ def on_greet(mob, actor):
     if not isnpc(actor):
         interpret(mob, "tell " + str(actor) + " I don't know if you will receive this message.")
 ```
-
-### inroom(entity)
-
-If ``entity`` is a character, then return the room he/she is in. If ``entity`` is an object and it's in a room, then return that room. If it's not in a room, then return ``None``. "Not in a room" means it's either being carried, or is inside another object.
 
 ### isfighting(actor, enemy)
 
@@ -104,6 +112,10 @@ Return ``True`` if ``actor`` is an NPC. Otherwise return ``False``.
 ### level(actor)
 
 If ``actor`` is a player character, return level of his/her main ability. If immortal, then return immortal level. Otherwise, if NPC, return its normal level.
+
+### log(message)
+
+Write a message to the log channel. Does NOT abort the script.
 
 ### objects(entity)
 
@@ -156,6 +168,20 @@ def on_greet(mob, actor):
 
 Move ``entity`` into ``container``. If ``entity`` is an object, then ``container`` can be a room, character, or another object.
 If ``entity`` is a character, then ``container`` must be a room.
+
+### type(variable)
+
+Return the name of the type of ``variable``. This can be used to check the runtime type of a variable. Useful for functions that can support different types as parameter.
+
+```python
+a = "123"
+b = 123
+c = [1, 2, 3]
+
+type(a) # returns "string"
+type(b) # returns "int"
+type(c) # returns "list"
+```
 
 ### vnum(entity)
 
