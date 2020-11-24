@@ -130,6 +130,15 @@ def on_time(mob):
     pass
 ```
 
+#### SPAWN_PROG
+
+Called when ``mob`` (re)spawns.
+
+```python
+def on_spawn(mob):
+    pass
+```
+
 ## Object event handler function signatures
 
 #### RAND_PROG
@@ -270,6 +279,15 @@ def on_speech(obj, actor, txt):
     pass
 ```
 
+#### SPAWN_PROG
+
+Called when ``obj`` (re)spawns.
+
+```python
+def on_spawn(obj):
+    pass
+```
+
 ## Room event handler function signatures
 
 #### LEAVE_PROG
@@ -359,5 +377,16 @@ def on_hour(room):
 
 ```python
 def on_time(room):
+    pass
+```
+
+#### SPAWN_PROG
+
+Called when ``room`` spawns. In other words, it's called exactly once just after mud has booted.
+Why is this useful? It can be used in plugins to, say, create exits to other areas. And I'm
+sure someone will find other creative uses.
+
+```python
+def on_spawn(room):
     pass
 ```
