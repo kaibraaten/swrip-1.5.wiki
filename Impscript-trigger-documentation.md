@@ -87,7 +87,7 @@ def on_hitpercent(mob, enemy):
 
 #### GIVE_PROG
 
-``actor`` gave ``obj`` to ``mob``.
+``actor`` gave ``obj`` to ``mob``. Tip: Use ``all`` as trigger argument then check for correct object in the script instead of relying on object name, which is very error prone.
 
 ```python
 def on_give(mob, actor, obj):
