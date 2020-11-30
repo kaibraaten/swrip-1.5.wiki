@@ -16,7 +16,7 @@ def on_wear(obj, actor):
     echo(actor, str(obj) + " feels a bit tight around your waist.")
 ```
 
-And that's all there is to it. If you don't add a function with the correct name and/or signature then you will get a runtime error.
+And that's all there is to it. If you don't add a function with the correct name and signature then you will get a runtime error.
 
 Oh, and by the way. The old mudprogs still work, but you can't add new ones. Any new trigger script you add will be interpreted as an Imp script. You can still edit existing mudprogs, though.
 
