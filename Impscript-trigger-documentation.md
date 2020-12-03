@@ -54,7 +54,7 @@ def on_fight(mob, actor):
 ``mob`` is killed.
 
 ```python
-def on_killed(mob, killer):
+def on_death(mob, killer):
     pass
 ```
 
