@@ -105,11 +105,17 @@ def on_speech(mob, actor, txt):
 
 #### SCRIPT_PROG
 
-Executed every 4 seconds. In legacy mudprogs the script will be executed one line at a time, every 4 seconds. In Impscript it does not execute one line at a time. So SCRIPT_PROG really works like RAND_PROG with argument 100. You can easily emulate SCRIPT_PROG using the ``wait()`` function.
+In legacy mudprogs the script will be executed one line at a time, every 4 seconds. In Impscript it does not execute one line at a time, so this trigger is not supported. However, you can use the SPAWN_PROG trigger combined with the ``wait()`` function to achieve the same effect. Here's an example from the newbie school:
 
 ```python
-def on_script(mob):
-    pass
+def on_spawn(mob):
+    messages = ["My brother is dead.", "Killed by a stray blaster shot.", "If only he had made a clone."]
+    idx = 0
+
+    while True:
+        say(mob, messages[idx % len(messages)])
+        idx = idx + 1
+        wait(4.0)
 ```
 
 #### HOUR_PROG
