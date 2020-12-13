@@ -105,7 +105,7 @@ def on_speech(mob, actor, txt):
 
 #### SCRIPT_PROG
 
-In legacy mudprogs the script will be executed one line at a time, every 4 seconds. In Impscript it does not execute one line at a time, so this trigger is not supported. However, you can use the SPAWN_PROG trigger combined with the ``wait()`` function to achieve the same effect. Here's an example from the newbie school:
+In legacy mudprogs the script will be executed one line at a time, every 4 seconds. Impscripts are not executed one line at a time, so this trigger is not supported. However, you can use the SPAWN_PROG trigger combined with the ``wait()`` function to achieve the same effect. Here's an example from the newbie school:
 
 ```python
 def on_spawn(mob):
