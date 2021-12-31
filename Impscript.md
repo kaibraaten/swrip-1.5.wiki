@@ -6,6 +6,11 @@ But then I took a course where we had to write an interpreter for a mini-version
 
 In the following we will discuss the mud-specific extensions to Imp.
 
+# Performance
+
+Since Impscript is a fully fledged programming language it allows you to do very advanced stuff. But realize that performance may be an issue if
+you go overboard. So keep your scripts lightweight. Do the heavy lifting on the C++ side instead.
+
 # Using Imp in triggers
 
 This topic [[has its own page|Impscript trigger documentation]].
