@@ -16,7 +16,7 @@ Aside from what's described in this text, guilds behave like normal subclans.
 
 ### Guild affiliation
 
-You'll notice that there are in fact three premade clans in the game. These are "The Empire", "The Rebel Alliance", and "Independent Factions". Any guild started by players must be a subclan of one of these. This affects what ships a guild can own, how enemy mobs react, and you can treat all subclans uniformly in scripts if needed. There may be other consequences that I don't remember right now.
+You'll notice that there are in fact three premade clans in the game. These are "The Empire", "The Rebel Alliance", and "Independent Factions". Any guild started by players must be a subclan of one of these. This affects what ships a guild can own, how enemy mobs react, and what backup mobs are spawned when using certain leadership skills. Also you can treat all subclans uniformly in scripts if needed. There may be other consequences that I don't remember right now.
 
 It's currently not possible to change a guild's affiliation.
 
