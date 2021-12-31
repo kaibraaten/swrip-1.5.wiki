@@ -47,7 +47,7 @@ def on_rand(room):
 
 ### count(object)
 
-Return number of object in a stack of objects. For instance: Character has "a medpac (3)" in inventory. This function would return 3.
+Return number of objects in a stack of objects. For instance: Character has "a medpac (3)" in inventory. This function would return 3.
 
 
 
