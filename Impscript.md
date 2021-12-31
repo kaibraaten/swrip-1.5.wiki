@@ -172,7 +172,7 @@ def on_greet(mob, actor):
 
 Note: The object is spawned in a dedicated room. By default this is vnum 4 in the core.lua area.
 
-### spawnmob(vnum [, timer])
+### spawnmob(vnum)
 
 Create a new instance of a mobile. Note that the new mobile is not placed in the current room, since this scripting system has no notion of "current room". You'll need to place it with the ``transfer()`` function. Return a reference to this new mobile.
 
