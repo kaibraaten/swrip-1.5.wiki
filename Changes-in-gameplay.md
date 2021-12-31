@@ -26,7 +26,7 @@ Anyone can start a new guild with the `startguild` command. The syntax is:
 
 `> startguild <imperial|rebel|independent> <guild name>`
 
-Starting a guild costs money. The price is defined in `clan.hpp` with the `GUILD_PRICE` constant. At the time of writing the price is 100,000 credits. If you set it to a negative value it will be caught by an assert in DEBUG builds.
+Starting a guild costs money. The price is defined in `clan.hpp` with the `GUILD_PRICE` constant. At the time of writing the price is 100,000 credits.
 
 ### How to join a guild
 
