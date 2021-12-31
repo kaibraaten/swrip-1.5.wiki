@@ -162,6 +162,8 @@ For npcs the skill level is equal to that npc's level.
 
 Create a new instance of an object. Note that the new object is not placed in the current room, since this scripting system has no notion of "current room". You'll need to place it with the ``transfer()`` function. Return a reference to this new object.
 
+``vnum`` can also be a tag.
+
 ```python
 def on_greet(mob, actor):
     obj = spawnobj(1234)
