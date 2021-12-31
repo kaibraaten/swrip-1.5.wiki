@@ -156,7 +156,7 @@ See also ``getdata()``.
 ### skill(actor, skillname)
 
 Return skill level that ``actor`` has in ``skillname``. If ``skillname`` doesn't exist then script aborts with runtime error.
-For npcs the skill level is equal to its level.
+For npcs the skill level is equal to that npc's level.
 
 ### spawnobj(vnum [, timer])
 
