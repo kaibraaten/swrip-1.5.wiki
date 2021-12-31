@@ -79,13 +79,17 @@ This overrides ``exit()`` from the standard library. That one would cause the en
 
 Retrieve data that was previously stored with ``setdata()``.
 
-### getroom(vnum)
+### getroom(arg)
 
-Return reference to a room object. ``vnum`` must be an integer > 0. If no room has vnum ``vnum``, then script is aborted with runtime error. This is because having scripts silently fail is a bad idea.
+Return reference to a room object.
 
-### inroom(entity)
+If ``arg`` is an integer then it is interpreted as a vnum. If there is no room with this vnum, then script is aborted with runtime error. This is because having scripts silently fail is a bad idea.
 
-If ``entity`` is a character, then return the room he/she is in. If ``entity`` is an object and it's in a room, then return that room. If it's not in a room, then return ``None``. "Not in a room" means it's either being carried, or is inside another object.
+If ``arg`` is a string then it is interpreted as a tag.
+
+If ``arg`` is a character then the character's location is returned.
+
+If ``arg`` is an object, and that object is in a room, then return that room. If the object is being carried or is inside another object, then ``None`` is returned instead.
 
 ## interpret(actor, command)
 
