@@ -198,5 +198,7 @@ MudProg commands:
 
 Impscript functions:
 * getroom()
+* spawnobj()
+* spawnmob()
 
 For instance: `mptransfer $n #LarsHomestead`
