@@ -184,13 +184,19 @@ To use a tag where you'd normally use a vnum, just prefix the tag with a hash ch
 
 ### Supported commands
 
+Immortal commands:
 * goto
 * at
 * transfer
+
+MudProg commands:
 * mpgoto
 * mpat
 * mpclosepassage
 * mpopenpassage
 * mptransfer
+
+Impscript functions:
+* getroom()
 
 For instance: `mptransfer $n #LarsHomestead`
