@@ -170,6 +170,22 @@ def on_greet(mob, actor):
     transfer(obj, actor)
 ```
 
+Note: The object is spawned in a dedicated room. By default this is vnum 4 in the core.lua area.
+
+### spawnmob(vnum [, timer])
+
+Create a new instance of a mobile. Note that the new mobile is not placed in the current room, since this scripting system has no notion of "current room". You'll need to place it with the ``transfer()`` function. Return a reference to this new mobile.
+
+``vnum`` can also be a tag.
+
+```python
+def on_enter(room, actor):
+    stormtrooper = spawnmob("stormtrooper") # Both tag and vnum are valid.
+    transfer(stormtrooper, room)
+```
+
+Note: The mobile is spawned in a dedicated room. By default this is vnum 4 in the core.lua area.
+
 ### transfer(entity, container)
 
 Move ``entity`` into ``container``. If ``entity`` is an object, then ``container`` can be a room, character, or another object.
