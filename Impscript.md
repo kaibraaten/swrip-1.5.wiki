@@ -145,7 +145,7 @@ Make ``actor`` say ``text``.
 
 ### setdata(actor, key, value)
 
-This will store Imp values on a character. In the case of player characters and pets the values are permanent. In the case of regular mobs, the values live until the mob dies, or a reboot.
+This will store Imp values on a character which later can be retrieved with ``getdata()``. In the case of player characters and pets the values are permanent. In the case of regular mobs, the values live until the mob dies, or a reboot.
 
 ``value`` can be a None, bool, integer, float, string, list or dictionary. If you try to save any other types you will get a runtime error. This works recursively, such that if ``value`` is a list or dict it must only contain valid types as well.
 
